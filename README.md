@@ -107,6 +107,7 @@ inspired by [Awesome Python](https://github.com/vinta/awesome-python)
 | [RocketRide](https://github.com/rocketride-org/rocketride-server)                     | AI meta-harness with a C++ runtime to build and operate agents in production           | Docker, Marketplace, Source  | MIT          |
 | [Second Brain](https://github.com/mshtawythug/second-brain)                           | Local-first knowledge base CLI with hybrid and GraphRAG search, plus MCP server        | pip, Docker                  | MIT          |
 | [ThoughtDAG](https://github.com/chenxiachan/thoughtdag)                               | Visual LLM workspace where graph edges control which nodes enter model context         | npm                          | MIT          |
+| [TrinaxAI](https://github.com/TrinaxCode/TrinaxAI)                                    | Local-first assistant with cited answers over your files, a CLI and a LAN PWA          | npm                          | AGPL-3.0     |
 | [Typescript UI](https://github.com/ollama-interface/Ollama-Gui)                       | TypeScript web GUI for Ollama                                                          | npm                          | MIT          |
 
 ## Mobile Apps
